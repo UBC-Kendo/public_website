@@ -64,9 +64,13 @@
 
 .navbar__dropdown {
   position: relative;
+  display: flex;
+  align-items: center;
 }
 
 .navbar__dropdown-toggle {
+  display: block;
+  line-height: 1.5;
   background: none;
   border: none;
   padding: 0;
